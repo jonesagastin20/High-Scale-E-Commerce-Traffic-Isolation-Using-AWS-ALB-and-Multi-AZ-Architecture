@@ -65,11 +65,11 @@ This architecture implements **Layer 7 intelligent routing** to isolate traffic 
 └──────┬───────┘    └──────┬───────┘    └──────┬───────┘
        │                   │                   │
        ▼                   ▼                   ▼
-┌─────────────┐    ┌─────────────┐    ┌─────────────┐
-│ Instance M1 │    │ Instance M2 │    │ Instance M3 │
-│  (Zone A)   │    │  (Zone B)   │    │  (Zone C)   │
-│  10.0.1.x   │    │  10.0.2.x   │    │  10.0.3.x   │
-└─────────────┘    └─────────────┘    └─────────────┘
+┌─────────────┐    ┌─────────────┐      ┌─────────────┐
+│ Instance M1 │    │ Instance M2 │      │ Instance M3 │
+│  (Zone A)   │    │  (Zone B)   │      │  (Zone C)   │
+│  10.0.1.x   │    │  10.0.2.x   │      │  10.0.3.x   │
+└─────────────┘    └─────────────┘      └─────────────┘
 
                   DEFAULT TRAFFIC (/)
                          │
